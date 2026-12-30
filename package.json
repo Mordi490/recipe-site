@@ -30,7 +30,8 @@
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "vite-plus": "1.12.0"
+    "vite-plus": "1.12.0",
+    "wrangler": "^4.177.0"
   },
   "packageManager": "pnpm@10.33.0"
 }
