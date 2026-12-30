@@ -3,7 +3,7 @@ title: Prinsessekake 3
 tags: ["dessert", "kake"]
 ingredienser: ["smør", "potetmel", "bakepulver", "egg", "sukker", "konjakk", "melis"]
 images: ["../../assets/recipe-images/web_prinsessekake-3.jpg",
-"../../assets/recipe-images/prinsessekake-preview.jpg"]
+  "../../assets/recipe-images/prinsessekake-preview.jpg"]
 ---
 
 # Prinsessekake 3

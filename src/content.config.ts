@@ -1,9 +1,11 @@
 import { glob } from "astro/loaders";
-import { defineCollection, z } from "astro:content";
+import { z } from "astro/zod";
+import { defineCollection } from "astro:content";
 
 const oppskrifter = defineCollection({
   loader: glob({
-    pattern: "**/*.md",
+    // Astro now includes filenames with colons; keep unreviewed recipes unpublished.
+    pattern: ["**/*.md", "!**/CONF:*.md", "!**/FIXME:*.md"],
     base: "./src/content/oppskrifter",
   }),
   schema: ({ image }) =>

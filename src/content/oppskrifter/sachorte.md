@@ -3,7 +3,7 @@ title: Sachorte
 tags: ["dessert", "kake"]
 ingredienser: ["smør", "kokesjokolade", "egg", "sukker", "kakao", "bakepulver", "vaniljesukker", "aprikosmarmelade", "dronning sjokolade", "sjokoladeblonder", "bringebær"]
 images: ["../../assets/recipe-images/web_myke-cookie-sachorte.jpg",
-"../../assets/recipe-images/sachorte-preview.jpg"]
+  "../../assets/recipe-images/sachorte-preview.jpg"]
 ---
 
 # Sachorte

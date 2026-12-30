@@ -3,7 +3,7 @@ title: Riskake fra Sovjet
 tags: ["dessert", "småkaker"]
 ingredienser: ["rundkornet ris", "melk", "yohurt", "sukker", "mandeldråper", "egg", "syltetøy"]
 images: ["../../assets/recipe-images/web_riskake-fra-sovjet.jpg",
-"../../assets/recipe-images/riskake-fra-sovjet-preview.jpg"]
+  "../../assets/recipe-images/riskake-fra-sovjet-preview.jpg"]
 ---
 
 # Riskake fra Sovjet

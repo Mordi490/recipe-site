@@ -3,7 +3,7 @@ title: Kjertis sommerkake
 tags: ["dessert", "kake"]
 ingredienser: ["hvetemel", "sukker", "bakepulver", "smør", "melk", "egg", "sitronsaft", "epler", "kanel", "mandler",]
 images: ["../../assets/recipe-images/web_kjerstis-sommerkake.jpg",
-"../../assets/recipe-images/kjerstis-sommerkake-preview.jpg"]
+  "../../assets/recipe-images/kjerstis-sommerkake-preview.jpg"]
 ---
 
 # Kjertis sommerkake

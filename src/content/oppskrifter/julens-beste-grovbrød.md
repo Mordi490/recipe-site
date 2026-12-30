@@ -3,7 +3,7 @@ title: Julens beste grovbrød
 tags: ["brød"]
 ingredienser: ["gjær", "skummet kulturmelk", "grov hvete", "rugmel", "hvetemel", "hvetekli"]
 images: ["../../assets/recipe-images/web_julens-beste-grovbrød.jpg",
-"../../assets/recipe-images/julens-beste-grovbrød-preview.jpg"]
+  "../../assets/recipe-images/julens-beste-grovbrød-preview.jpg"]
 ---
 
 # Julens beste grovbrød

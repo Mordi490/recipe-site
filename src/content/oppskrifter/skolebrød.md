@@ -3,7 +3,7 @@ title: skolebrød
 tags: ["dessert", "bolle"]
 ingredienser: ["melis", "vaniljekrem", "smør", "melk", "gjær", "sukker", "kardemomme", "hvetemel"]
 images: ["../../assets/recipe-images/web_prinsessekake-skolebrød.jpg",
-"../../assets/recipe-images/skolebrød-preview.jpg"]
+  "../../assets/recipe-images/skolebrød-preview.jpg"]
 ---
 
 # skolebrød

@@ -38,8 +38,7 @@ const pages = {
   ...staticPages,
 };
 
-export const { getStaticPaths, GET } = OGImageRoute({
-  param: "route",
+export const { getStaticPaths, GET } = await OGImageRoute({
   pages,
   getImageOptions: (path, page) => {
     return {

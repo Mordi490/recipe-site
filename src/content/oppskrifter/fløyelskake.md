@@ -3,7 +3,7 @@ title: Fløyelskake
 tags: ["dessert", "kake"]
 ingredienser: ["smør", "sukker", "egg", "hvetemel", "bakepulver", "vaniljesukker", "fløte"]
 images: ["../../assets/recipe-images/web_fløyelskake.jpg",
-"../../assets/recipe-images/fløyelskake-preview.jpg"]
+  "../../assets/recipe-images/fløyelskake-preview.jpg"]
 ---
 
 # Fløyelskake

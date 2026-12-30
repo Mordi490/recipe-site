@@ -10,9 +10,9 @@ import Layout from "../layouts/Layout.astro";
   <div class="pt4 flex flex-col items-center pb-2">
     <aside class="grid w-fit px-8 py-4">
       <div class="flex flex-col">
-        <label for="search" class="text-2xl font-bold"
-          >Søk etter oppskrift</label
-        >
+        <label for="search" class="text-2xl font-bold">
+          Søk etter oppskrift
+        </label>
       </div>
       <input
         type="search"
@@ -22,7 +22,7 @@ import Layout from "../layouts/Layout.astro";
         max="40"
         placeholder="Søk"
         required
-        class="rounded-lg border-2 border-solid px-4 py-2 text-lg text-gray-800 focus:border-blue-300 focus:outline-none focus:ring"
+        class="rounded-lg border-2 border-solid border-gray-200 px-4 py-2 text-lg text-gray-800 focus:border-blue-300 focus:ring-3 focus:ring-blue-500/50 focus:outline-hidden"
       />
     </aside>
     <p id="searchReadOut"></p>
@@ -31,8 +31,7 @@ import Layout from "../layouts/Layout.astro";
     <ul
       id="searchResult"
       class="flex flex-col gap-2 py-2 sm:grid-cols-2 xl:grid-cols-3"
-    >
-    </ul>
+    ></ul>
   </section>
 </Layout>
 

@@ -3,7 +3,7 @@ title: Gretes beste eplemunker
 tags: ["bakverk", "småkaker"]
 ingredienser: ["egg", "sukker", "melk", "sitron", "smør", "hvetemel", "bakepulver", "eple"]
 images: ["../../assets/recipe-images/web_gretes-beste-eplemunker.jpg",
-"../../assets/recipe-images/gretas-eplemunker.jpg"]
+  "../../assets/recipe-images/gretas-eplemunker.jpg"]
 ---
 
 # Gretes beste eplemunker

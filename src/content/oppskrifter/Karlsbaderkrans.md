@@ -3,7 +3,7 @@ title: Karlsbaderkrans
 tags: ["dessert", "bakverk", "kake"]
 ingredienser: ["smør", "melk", "hvetemel", "eggeplommer", "sukker", "makronfyll", "egg", "melis", "romdråper"]
 images: ["../../assets/recipe-images/web_karlsbaderkrans.jpg",
-"../../assets/recipe-images/karlsbaderkrans-preview.jpg"]
+  "../../assets/recipe-images/karlsbaderkrans-preview.jpg"]
 ---
 
 # Karlsbaderkrans

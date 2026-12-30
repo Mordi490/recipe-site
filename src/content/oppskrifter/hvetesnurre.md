@@ -3,7 +3,7 @@ title: Hvetesnurre
 tags: ["bolle"]
 ingredienser: ["hvetemel", "gjær", "sukker", "kardemomme", "smør", "melk", "vaniljekrem", "rosiner"]
 images: ["../../assets/recipe-images/web_hvetesnurre.jpg",
-"../../assets/recipe-images/hvetesnurre-preview.jpg"]
+  "../../assets/recipe-images/hvetesnurre-preview.jpg"]
 ---
 
 # Hvetesnurre

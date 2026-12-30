@@ -1,6 +1,9 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-atkinson: "Atkinson-Hyperlegible", system-ui, sans-serif;
+}
 
 /* Normal Text */
 @font-face {
@@ -33,5 +36,5 @@
 }
 
 html {
-  font-family: "Atkinson-Hyperlegible", system-ui, sans-serif;
+  font-family: var(--font-atkinson);
 }

@@ -3,7 +3,7 @@ title: Ovnspannekake med bær
 tags: ["dessert", "kake"]
 ingredienser: ["hvetemel", "sukker", "melk", "egg", "jordbær", "smør", "eggeplommer", "fløte", "vaniljesukker", "bjørnebær"]
 images: ["../../assets/recipe-images/web_ovnspannekake-med-bær-en.jpg",
-"../../assets/recipe-images/web_ovnspannekake-med-bær-to.jpg"]
+  "../../assets/recipe-images/web_ovnspannekake-med-bær-to.jpg"]
 ---
 
 # Ovnspannekake med bær
