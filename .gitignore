@@ -23,6 +23,11 @@ pnpm-debug.log*
 # Vercel
 .vercel/*
 
+# Cloudflare
+.wrangler/
+.dev.vars*
+
+
 # vscode
 .vscode
 
