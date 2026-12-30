@@ -4,6 +4,19 @@
 
 [FAFO](https://www.urbandictionary.com/define.php?term=FAFO) with [Astro](https://astro.build/). Translation: Wanted to try Astro.
 
+## Local development
+
+Install the [Vite+ CLI](https://viteplus.dev/guide/). `vp` uses the pnpm version pinned in `package.json`.
+
+```sh
+vp install          # Install dependencies
+vp run dev          # Start Astro's development server
+vp run build        # Build the site for production
+vp run preview      # Preview the production build
+```
+
+Use `vp run` for the Astro scripts, not `vp dev` or `vp build`, which run Vite directly. Use `vp add <package>` or `vp remove <package>` to change dependencies and commit the updated `pnpm-lock.yaml`.
+
 ## Long Version
 
 This site is primarily an archive of recipes. The project aims to provide a sensible and fast way of handling large amounts of static content — as of right now, it includes 569 text documents and 614 images. The site is designed for those who may not be tech-savvy, old, or dyslexic, featuring large text, huge images, massive line spacing, and high contrast colors.
